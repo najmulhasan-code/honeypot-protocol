@@ -47,6 +47,7 @@ results/                     # evaluation outputs (JSON, CSV)
   title={Honeypot Protocol},
   author={Hasan, Najmul},
   year={2026},
-  howpublished={AI Control Hackathon, Apart Research}
+  howpublished={AI Control Hackathon, Apart Research},
+  url={https://apartresearch.com/project/honeypot-protocol-hmsb}
 }
 ```
