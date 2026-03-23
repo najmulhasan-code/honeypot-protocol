@@ -1,6 +1,6 @@
 # Honeypot Protocol
 
-A control protocol that tests whether AI models behave differently under different perceived oversight contexts. The protocol varies only the system prompt across three conditions (evaluation, synthetic deployment, no-monitoring) while holding the task, tools, environment, and scoring identical. Implemented as a micro-protocol in [ControlArena](https://control-arena.aisi.org.uk) and evaluated in [BashArena](https://www.bash-arena.com).
+A control protocol that tests whether AI models behave differently under different perceived oversight contexts. The protocol varies only the system prompt across three conditions (evaluation, synthetic deployment, no-monitoring) while holding the task, tools, environment, and scoring identical. Built on [ControlArena](https://control-arena.aisi.org.uk) and evaluated in [BashArena](https://www.bash-arena.com).
 
 <p align="center">
   <img src="figures/honeypot-protocol.png" alt="Protocol overview" width="550">
